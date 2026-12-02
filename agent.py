@@ -15,7 +15,6 @@ class AgentBuilder:
     def __init__(self):
         self._tools: list[BaseTool | Any] = []
         self._system_prompt: str = ""
-        self._max_chars = 24_000
         self._agent = None
         self._llm = ChatOpenAI(
             model=settings.openai_model_name,
