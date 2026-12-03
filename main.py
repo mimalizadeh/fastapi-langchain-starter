@@ -11,6 +11,10 @@ logger = getLogger(__name__)
 logger.info(f"Starting {settings.app_name} with debug={settings.debug}")
 
 # FastAPI service config
-app = FastAPI(description="Resume Checker")
+app = FastAPI(
+    description="FastAPI - Langchain Starter Template",
+    title=settings.app_name,
+    debug=settings.debug,
+)
 
 app.include_router(agent_router, tags=["Agent"])
