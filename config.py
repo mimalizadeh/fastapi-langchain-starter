@@ -11,7 +11,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    app_name: str = "Check Resume Agent"
+    app_name: str = "FastAPI - Langchain Starter Template"
     debug: bool = False
 
     # OpenAI Model Details
